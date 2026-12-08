@@ -1,6 +1,3 @@
-# virtual-hand-mouse
-Air Gesture Mouse  - Control Your Cursor with Hand Movements
-
 # Hand Gesture Virtual Mouse
 
 Control your computer mouse with hand gestures using only your webcam. Built with Python, OpenCV, MediaPipe, NumPy and PyAutoGUI.
@@ -26,7 +23,7 @@ pip install opencv-python mediapipe numpy pyautogui
 The code works in any Python IDE or editor (VS Code, PyCharm, IDLE, etc.). Open `hand_mouse.py` and run it, or use the terminal:
 
 ```bash
-python hand_mouse.py 
+python hand_mouse.py
 ```
 
 ## Gestures
@@ -40,4 +37,3 @@ python hand_mouse.py
 ## 📺 YouTube
 
 **Subscribe to TechWithAQK YouTube channel** for more projects and tutorials.
-
